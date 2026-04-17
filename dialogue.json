@@ -1,0 +1,211 @@
+[
+    {
+        "nodes": [
+            {
+                "bgmPath": "sounds/bgms/Crystal Clear Loop.mp3",
+                "branchIndex": 0,
+                "choices": [],
+                "imagePath": "images/bgs/cafe_lu.png",
+                "imageTransitionMs": 600,
+                "speaker": "Speaker1",
+                "text": "Text for the first dialogue node. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum."
+            },
+            {
+                "bgmPath": "sounds/bgms/Countersunk Fast.mp3",
+                "branchIndex": 0,
+                "choices": [],
+                "imagePath": "images/bgs/bremen.png",
+                "imageTransitionMs": 600,
+                "speaker": "New Speaker",
+                "text": "New dialogue text..."
+            },
+            {
+                "bgmPath": "",
+                "branchIndex": 0,
+                "choices": [],
+                "imagePath": "",
+                "imageTransitionMs": 600,
+                "speaker": "New Speaker",
+                "text": "New dialogue text..."
+            },
+            {
+                "bgmPath": "",
+                "branchIndex": 0,
+                "choices": [],
+                "imagePath": "",
+                "imageTransitionMs": 600,
+                "speaker": "The éntera",
+                "text": "Unfortunately, for us time has not been kind to you, it's time to decide the fate of the proletariat."
+            },
+            {
+                "bgmPath": "",
+                "branchIndex": 0,
+                "choices": [
+                    {
+                        "label": "Revive communism",
+                        "targetBranchIndex": 1
+                    },
+                    {
+                        "label": "Take your constipation medicine",
+                        "targetBranchIndex": 2
+                    }
+                ],
+                "imagePath": "images/bgs/pyramids.png",
+                "imageTransitionMs": 600,
+                "speaker": "Entera",
+                "text": "Unfortunately, for us time has not been kind to you, it's time to decide the fate of the proletariat."
+            },
+            {
+                "bgmPath": "sounds/bgms/Caustic.mp3",
+                "branchIndex": 1,
+                "choices": [],
+                "imagePath": "images/bgs/bremen.png",
+                "imageTransitionMs": 600,
+                "speaker": "Narrator2.1",
+                "text": "coo:??L? test 2.1 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum."
+            },
+            {
+                "bgmPath": "",
+                "branchIndex": 1,
+                "choices": [],
+                "imagePath": "",
+                "imageTransitionMs": 600,
+                "speaker": "Narrator2.2",
+                "text": "test 2.2 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum."
+            },
+            {
+                "bgmPath": "",
+                "branchIndex": 1,
+                "choices": [],
+                "imagePath": "images/bgs/cafe_lu.png",
+                "imageTransitionMs": 600,
+                "speaker": "Narrator2.2",
+                "text": "test 2.3 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum."
+            },
+            {
+                "bgmPath": "sounds/bgms/Curiosity.mp3",
+                "branchIndex": 2,
+                "choices": [],
+                "imagePath": "images/bgs/liminal_space.png",
+                "imageTransitionMs": 600,
+                "speaker": "Narrator3.2",
+                "text": "test 3.1 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum."
+            }
+        ],
+        "storyName": "Test"
+    },
+    {
+        "nodes": [
+            {
+                "bgmPath": "sounds/bgms/Crystal Clear Loop.mp3",
+                "branchIndex": 0,
+                "choices": [],
+                "imagePath": "images/bgs/cafe_lu.png",
+                "imageTransitionMs": 600,
+                "speaker": "Forest Guide",
+                "text": "Welcome to the mysterious forest. Many travelers have passed through here, but few have returned. What brings you to this place?"
+            },
+            {
+                "bgmPath": "",
+                "branchIndex": 0,
+                "choices": [
+                    {
+                        "label": "Search for treasure",
+                        "targetBranchIndex": 1
+                    },
+                    {
+                        "label": "Find a way out",
+                        "targetBranchIndex": 2
+                    }
+                ],
+                "imagePath": "images/bgs/pyramids.png",
+                "imageTransitionMs": 600,
+                "speaker": "Forest Guide",
+                "text": "I see determination in your eyes. Choose wisely, for the forest rewards the bold but punishes the foolish."
+            },
+            {
+                "bgmPath": "sounds/bgms/Caustic.mp3",
+                "branchIndex": 1,
+                "choices": [],
+                "imagePath": "images/bgs/bremen.png",
+                "imageTransitionMs": 600,
+                "speaker": "Treasure Hunter",
+                "text": "You venture deeper into the forest, guided only by greed. Soon you find an ancient temple with gold and jewels!"
+            },
+            {
+                "bgmPath": "sounds/bgms/Curiosity.mp3",
+                "branchIndex": 2,
+                "choices": [],
+                "imagePath": "images/bgs/liminal_space.png",
+                "imageTransitionMs": 600,
+                "speaker": "Lost Wanderer",
+                "text": "You follow the sound of running water and discover a clear path out of the forest. Safety awaits beyond the trees."
+            }
+        ],
+        "storyName": "A Mysterious Forest"
+    },
+    {
+        "nodes": [
+            {
+                "bgmPath": "sounds/bgms/Crystal Clear Loop.mp3",
+                "branchIndex": 0,
+                "choices": [],
+                "imagePath": "images/bgs/cafe_lu.png",
+                "imageTransitionMs": 600,
+                "speaker": "Old Friend",
+                "text": "It has been years since we last met. So much has changed. Do you remember the promises we made?"
+            },
+            {
+                "bgmPath": "",
+                "branchIndex": 0,
+                "choices": [
+                    {
+                        "label": "Remember everything",
+                        "targetBranchIndex": 1
+                    },
+                    {
+                        "label": "Let the past fade",
+                        "targetBranchIndex": 2
+                    }
+                ],
+                "imagePath": "images/bgs/pyramids.png",
+                "imageTransitionMs": 600,
+                "speaker": "Old Friend",
+                "text": "The past defines who we are. What will you choose to do with these memories?"
+            },
+            {
+                "bgmPath": "sounds/bgms/Caustic.mp3",
+                "branchIndex": 1,
+                "choices": [],
+                "imagePath": "images/bgs/bremen.png",
+                "imageTransitionMs": 600,
+                "speaker": "Old Friend",
+                "text": "Your loyalty means everything to me. Together, we shall rebuild what was lost."
+            },
+            {
+                "bgmPath": "sounds/bgms/Curiosity.mp3",
+                "branchIndex": 2,
+                "choices": [],
+                "imagePath": "images/bgs/liminal_space.png",
+                "imageTransitionMs": 600,
+                "speaker": "Old Friend",
+                "text": "I understand. Sometimes the only way to move forward is to leave the past behind. Farewell, my friend."
+            }
+        ],
+        "storyName": "The Last Meeting"
+    },
+    {
+        "nodes": [
+            {
+                "bgmPath": "",
+                "branchIndex": 0,
+                "choices": [],
+                "imagePath": "images/bgs/liminal_space.png",
+                "imageTransitionMs": 600,
+                "speaker": "New Speaker",
+                "text": "New story begins here..."
+            }
+        ],
+        "storyName": "New Story"
+    }
+]

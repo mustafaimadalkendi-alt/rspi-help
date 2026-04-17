@@ -1,0 +1,473 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:228 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The target system is: Linux -  - aarch64
+      The host system is: Linux - 6.6.87.2-microsoft-standard-WSL2 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+      Compiler: /usr/bin/aarch64-linux-gnu-gcc 
+      Build flags: -isystem;/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu;-B/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu;-B/usr/bin;-fuse-ld=lld;-isystem;/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include
+      Id flags:  
+      
+      The output was:
+      1
+      ld.lld: error: /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/libc.so:5: cannot find /lib/aarch64-linux-gnu/libc.so.6 inside /
+      >>> GROUP ( /lib/aarch64-linux-gnu/libc.so.6 /usr/lib/aarch64-linux-gnu/libc_nonshared.a  AS_NEEDED ( /lib/ld-linux-aarch64.so.1 ) )
+      >>>         ^
+      collect2: error: ld returned 1 exit status
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/aarch64-linux-gnu-gcc 
+      Build flags: -isystem;/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu;-B/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu;-B/usr/bin;-fuse-ld=lld;-isystem;/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+      
+      The C compiler identification is GNU, found in:
+        /mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/3.28.3/CompilerIdC/CMakeCCompilerId.o
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: /usr/bin/aarch64-linux-gnu-g++ 
+      Build flags: -isystem;/usr/aarch64-linux-gnu/include/c++;-isystem;/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu;-B/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu;-B/usr/bin;-fuse-ld=lld;-U__GTHREAD_COND_INIT;-D__GTHREAD_COND_INIT=0;-isystem;/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include
+      Id flags:  
+      
+      The output was:
+      1
+      ld.lld: error: /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/libm.so:4: cannot find /lib/aarch64-linux-gnu/libm.so.6 inside /
+      >>> GROUP ( /lib/aarch64-linux-gnu/libm.so.6  AS_NEEDED ( /lib/aarch64-linux-gnu/libmvec.so.1 ) )
+      >>>         ^
+      collect2: error: ld returned 1 exit status
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/aarch64-linux-gnu-g++ 
+      Build flags: -isystem;/usr/aarch64-linux-gnu/include/c++;-isystem;/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu;-B/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu;-B/usr/bin;-fuse-ld=lld;-U__GTHREAD_COND_INIT;-D__GTHREAD_COND_INIT=0;-isystem;/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.o"
+      
+      The CXX compiler identification is GNU, found in:
+        /mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/3.28.3/CompilerIdCXX/CMakeCXXCompilerId.o
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-yBovWE"
+      binary: "/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-yBovWE"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-isystem \"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu\" -B\"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu\" -B\"/usr/bin\" -fuse-ld=lld -isystem \"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include\""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,--sysroot=\"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot\" -L\"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu\" -static-libgcc -static-libstdc++ -L\"/usr/lib/gcc-cross/aarch64-linux-gnu/13\""
+      CMAKE_SYSROOT: "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-yBovWE'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e8fb5/fast
+        gmake: Warning: File 'Makefile' has modification time 0.016 s in the future
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e8fb5.dir/build.make CMakeFiles/cmTC_e8fb5.dir/build
+        gmake[1]: Entering directory '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-yBovWE'
+        gmake[1]: Warning: File 'CMakeFiles/cmTC_e8fb5.dir/progress.make' has modification time 0.032 s in the future
+        Building C object CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o
+        /usr/bin/aarch64-linux-gnu-gcc --sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot   -isystem "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu" -B"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu" -B"/usr/bin" -fuse-ld=lld -isystem "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include"    -v -o CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/aarch64-linux-gnu-gcc
+        Target: aarch64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --with-sysroot=/ --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-libquadmath --disable-libquadmath-support --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --without-target-system-zlib --enable-multiarch --enable-fix-cortex-a53-843419 --disable-werror --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=aarch64-linux-gnu --program-prefix=aarch64-linux-gnu- --includedir=/usr/aarch64-linux-gnu/include --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COLLECT_GCC_OPTIONS='--sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu' '-B' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu' '-B' '/usr/bin' '-fuse-ld=lld' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include' '-v' '-o' 'CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_e8fb5.dir/'
+         /usr/libexec/gcc-cross/aarch64-linux-gnu/13/cc1 -quiet -v -imultiarch aarch64-linux-gnu -isysroot /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot -isystem /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu -isystem /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_e8fb5.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mlittle-endian -mabi=lp64 -version -fuse-ld=lld -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/cch92C78.s
+        GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (aarch64-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include/aarch64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc-cross/aarch64-linux-gnu/13/include-fixed/aarch64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc-cross/aarch64-linux-gnu/13/include-fixed"
+        ignoring duplicate directory "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu
+         /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include
+         /usr/lib/gcc-cross/aarch64-linux-gnu/13/include
+         /usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include
+         /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include
+        End of search list.
+        Compiler executable checksum: 774dfd97968a1fad6c956ad8c20269d0
+        COLLECT_GCC_OPTIONS='--sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu' '-B' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu' '-B' '/usr/bin' '-fuse-ld=lld' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include' '-v' '-o' 'CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_e8fb5.dir/'
+         /usr/bin/aarch64-linux-gnu-as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o /tmp/cch92C78.s
+        GNU assembler version 2.42 (aarch64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
+        COMPILER_PATH=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/:/usr/bin/:/usr/libexec/gcc-cross/aarch64-linux-gnu/13/:/usr/libexec/gcc-cross/aarch64-linux-gnu/13/:/usr/libexec/gcc-cross/aarch64-linux-gnu/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/:/usr/lib/gcc-cross/aarch64-linux-gnu/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/bin/
+        LIBRARY_PATH=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/:/usr/bin/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/lib/../lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/lib/aarch64-linux-gnu/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/lib/../lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/../lib/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='--sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu' '-B' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu' '-B' '/usr/bin' '-fuse-ld=lld' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include' '-v' '-o' 'CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.'
+        Linking C static library libcmTC_e8fb5.a
+        /usr/bin/cmake -P CMakeFiles/cmTC_e8fb5.dir/cmake_clean_target.cmake
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e8fb5.dir/link.txt --verbose=1
+        /usr/bin/aarch64-linux-gnu-ar qc libcmTC_e8fb5.a CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o
+        /usr/bin/aarch64-linux-gnu-ranlib libcmTC_e8fb5.a
+        gmake[1]: warning:  Clock skew detected.  Your build may be incomplete.
+        gmake[1]: Leaving directory '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-yBovWE'
+        gmake: warning:  Clock skew detected.  Your build may be incomplete.
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu]
+          add: [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include]
+          add: [/usr/lib/gcc-cross/aarch64-linux-gnu/13/include]
+          add: [/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include]
+          add: [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include]
+        end of search list found
+        collapse include dir [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu] ==> [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu]
+        collapse include dir [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include] ==> [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include]
+        collapse include dir [/usr/lib/gcc-cross/aarch64-linux-gnu/13/include] ==> [/usr/lib/gcc-cross/aarch64-linux-gnu/13/include]
+        collapse include dir [/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include] ==> [/usr/aarch64-linux-gnu/include]
+        collapse include dir [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include] ==> [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include]
+        implicit include dirs: [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu;/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include;/usr/lib/gcc-cross/aarch64-linux-gnu/13/include;/usr/aarch64-linux-gnu/include;/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(aarch64-linux-gnu-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-yBovWE']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e8fb5/fast]
+        ignore line: [gmake: Warning: File 'Makefile' has modification time 0.016 s in the future]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_e8fb5.dir/build.make CMakeFiles/cmTC_e8fb5.dir/build]
+        ignore line: [gmake[1]: Entering directory '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-yBovWE']
+        ignore line: [gmake[1]: Warning: File 'CMakeFiles/cmTC_e8fb5.dir/progress.make' has modification time 0.032 s in the future]
+        ignore line: [Building C object CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/aarch64-linux-gnu-gcc --sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot   -isystem "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu" -B"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu" -B"/usr/bin" -fuse-ld=lld -isystem "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include"    -v -o CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/aarch64-linux-gnu-gcc]
+        ignore line: [Target: aarch64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --with-sysroot=/ --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-libquadmath --disable-libquadmath-support --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --without-target-system-zlib --enable-multiarch --enable-fix-cortex-a53-843419 --disable-werror --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=aarch64-linux-gnu --program-prefix=aarch64-linux-gnu- --includedir=/usr/aarch64-linux-gnu/include --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COLLECT_GCC_OPTIONS='--sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu' '-B' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu' '-B' '/usr/bin' '-fuse-ld=lld' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include' '-v' '-o' 'CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_e8fb5.dir/']
+        ignore line: [ /usr/libexec/gcc-cross/aarch64-linux-gnu/13/cc1 -quiet -v -imultiarch aarch64-linux-gnu -isysroot /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot -isystem /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu -isystem /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_e8fb5.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mlittle-endian -mabi=lp64 -version -fuse-ld=lld -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/cch92C78.s]
+        ignore line: [GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (aarch64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include/aarch64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc-cross/aarch64-linux-gnu/13/include-fixed/aarch64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc-cross/aarch64-linux-gnu/13/include-fixed"]
+        ignore line: [ignoring duplicate directory "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu]
+        ignore line: [ /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include]
+        ignore line: [ /usr/lib/gcc-cross/aarch64-linux-gnu/13/include]
+        ignore line: [ /usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include]
+        ignore line: [ /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 774dfd97968a1fad6c956ad8c20269d0]
+        ignore line: [COLLECT_GCC_OPTIONS='--sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu' '-B' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu' '-B' '/usr/bin' '-fuse-ld=lld' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include' '-v' '-o' 'CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_e8fb5.dir/']
+        ignore line: [ /usr/bin/aarch64-linux-gnu-as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o /tmp/cch92C78.s]
+        ignore line: [GNU assembler version 2.42 (aarch64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
+        ignore line: [COMPILER_PATH=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/:/usr/bin/:/usr/libexec/gcc-cross/aarch64-linux-gnu/13/:/usr/libexec/gcc-cross/aarch64-linux-gnu/13/:/usr/libexec/gcc-cross/aarch64-linux-gnu/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/:/usr/lib/gcc-cross/aarch64-linux-gnu/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/:/usr/bin/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/lib/../lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/lib/aarch64-linux-gnu/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/lib/../lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/../lib/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='--sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu' '-B' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu' '-B' '/usr/bin' '-fuse-ld=lld' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include' '-v' '-o' 'CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C static library libcmTC_e8fb5.a]
+        ignore line: [/usr/bin/cmake -P CMakeFiles/cmTC_e8fb5.dir/cmake_clean_target.cmake]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e8fb5.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/aarch64-linux-gnu-ar qc libcmTC_e8fb5.a CMakeFiles/cmTC_e8fb5.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/aarch64-linux-gnu-ranlib libcmTC_e8fb5.a]
+        ignore line: [gmake[1]: warning:  Clock skew detected.  Your build may be incomplete.]
+        ignore line: [gmake[1]: Leaving directory '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-yBovWE']
+        ignore line: [gmake: warning:  Clock skew detected.  Your build may be incomplete.]
+        ignore line: []
+        ignore line: []
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-wyV48S"
+      binary: "/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-wyV48S"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "-isystem \"/usr/aarch64-linux-gnu/include/c++\" -isystem \"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu\" -B\"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu\" -B\"/usr/bin\" -fuse-ld=lld -U__GTHREAD_COND_INIT -D__GTHREAD_COND_INIT=0 -isystem \"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include\""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,--sysroot=\"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot\" -L\"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu\" -static-libgcc -static-libstdc++ -L\"/usr/lib/gcc-cross/aarch64-linux-gnu/13\""
+      CMAKE_SYSROOT: "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-wyV48S'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c165d/fast
+        gmake: Warning: File 'Makefile' has modification time 0.095 s in the future
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c165d.dir/build.make CMakeFiles/cmTC_c165d.dir/build
+        gmake[1]: Entering directory '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-wyV48S'
+        gmake[1]: Warning: File 'CMakeFiles/cmTC_c165d.dir/flags.make' has modification time 0.078 s in the future
+        Building CXX object CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/aarch64-linux-gnu-g++ --sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot   -isystem "/usr/aarch64-linux-gnu/include/c++" -isystem "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu" -B"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu" -B"/usr/bin" -fuse-ld=lld -U__GTHREAD_COND_INIT -D__GTHREAD_COND_INIT=0 -isystem "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include"    -v -o CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/aarch64-linux-gnu-g++
+        Target: aarch64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --with-sysroot=/ --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-libquadmath --disable-libquadmath-support --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --without-target-system-zlib --enable-multiarch --enable-fix-cortex-a53-843419 --disable-werror --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=aarch64-linux-gnu --program-prefix=aarch64-linux-gnu- --includedir=/usr/aarch64-linux-gnu/include --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+        COLLECT_GCC_OPTIONS='--sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot' '-isystem' '/usr/aarch64-linux-gnu/include/c++' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu' '-B' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu' '-B' '/usr/bin' '-fuse-ld=lld' '-U' '__GTHREAD_COND_INIT' '-D' '__GTHREAD_COND_INIT=0' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include' '-v' '-o' 'CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_c165d.dir/'
+         /usr/libexec/gcc-cross/aarch64-linux-gnu/13/cc1plus -quiet -v -imultiarch aarch64-linux-gnu -isysroot /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot -D_GNU_SOURCE -U __GTHREAD_COND_INIT -D __GTHREAD_COND_INIT=0 -isystem /usr/aarch64-linux-gnu/include/c++ -isystem /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu -isystem /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c165d.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mlittle-endian -mabi=lp64 -version -fuse-ld=lld -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/ccOVOmmM.s
+        GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (aarch64-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include/aarch64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc-cross/aarch64-linux-gnu/13/include-fixed/aarch64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc-cross/aarch64-linux-gnu/13/include-fixed"
+        ignoring duplicate directory "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/aarch64-linux-gnu/include/c++
+         /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu
+         /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include
+         /usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include/c++/13
+         /usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include/c++/13/aarch64-linux-gnu
+         /usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include/c++/13/backward
+         /usr/lib/gcc-cross/aarch64-linux-gnu/13/include
+         /usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include
+         /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include
+        End of search list.
+        Compiler executable checksum: 53fc328ada3169ba3a5eb8baba694987
+        COLLECT_GCC_OPTIONS='--sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot' '-isystem' '/usr/aarch64-linux-gnu/include/c++' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu' '-B' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu' '-B' '/usr/bin' '-fuse-ld=lld' '-U' '__GTHREAD_COND_INIT' '-D' '__GTHREAD_COND_INIT=0' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include' '-v' '-o' 'CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_c165d.dir/'
+         /usr/bin/aarch64-linux-gnu-as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccOVOmmM.s
+        GNU assembler version 2.42 (aarch64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
+        COMPILER_PATH=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/:/usr/bin/:/usr/libexec/gcc-cross/aarch64-linux-gnu/13/:/usr/libexec/gcc-cross/aarch64-linux-gnu/13/:/usr/libexec/gcc-cross/aarch64-linux-gnu/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/:/usr/lib/gcc-cross/aarch64-linux-gnu/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/bin/
+        LIBRARY_PATH=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/:/usr/bin/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/lib/../lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/lib/aarch64-linux-gnu/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/lib/../lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/../lib/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='--sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot' '-isystem' '/usr/aarch64-linux-gnu/include/c++' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu' '-B' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu' '-B' '/usr/bin' '-fuse-ld=lld' '-U' '__GTHREAD_COND_INIT' '-D' '__GTHREAD_COND_INIT=0' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include' '-v' '-o' 'CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX static library libcmTC_c165d.a
+        /usr/bin/cmake -P CMakeFiles/cmTC_c165d.dir/cmake_clean_target.cmake
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c165d.dir/link.txt --verbose=1
+        /usr/bin/aarch64-linux-gnu-ar qc libcmTC_c165d.a CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/aarch64-linux-gnu-ranlib libcmTC_c165d.a
+        gmake[1]: warning:  Clock skew detected.  Your build may be incomplete.
+        gmake[1]: Leaving directory '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-wyV48S'
+        gmake: warning:  Clock skew detected.  Your build may be incomplete.
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/aarch64-linux-gnu/include/c++]
+          add: [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu]
+          add: [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include]
+          add: [/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include/c++/13]
+          add: [/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include/c++/13/aarch64-linux-gnu]
+          add: [/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include/c++/13/backward]
+          add: [/usr/lib/gcc-cross/aarch64-linux-gnu/13/include]
+          add: [/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include]
+          add: [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include]
+        end of search list found
+        collapse include dir [/usr/aarch64-linux-gnu/include/c++] ==> [/usr/aarch64-linux-gnu/include/c++]
+        collapse include dir [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu] ==> [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu]
+        collapse include dir [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include] ==> [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include]
+        collapse include dir [/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include/c++/13] ==> [/usr/aarch64-linux-gnu/include/c++/13]
+        collapse include dir [/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include/c++/13/aarch64-linux-gnu] ==> [/usr/aarch64-linux-gnu/include/c++/13/aarch64-linux-gnu]
+        collapse include dir [/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include/c++/13/backward] ==> [/usr/aarch64-linux-gnu/include/c++/13/backward]
+        collapse include dir [/usr/lib/gcc-cross/aarch64-linux-gnu/13/include] ==> [/usr/lib/gcc-cross/aarch64-linux-gnu/13/include]
+        collapse include dir [/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include] ==> [/usr/aarch64-linux-gnu/include]
+        collapse include dir [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include] ==> [/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include]
+        implicit include dirs: [/usr/aarch64-linux-gnu/include/c++;/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu;/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include;/usr/aarch64-linux-gnu/include/c++/13;/usr/aarch64-linux-gnu/include/c++/13/aarch64-linux-gnu;/usr/aarch64-linux-gnu/include/c++/13/backward;/usr/lib/gcc-cross/aarch64-linux-gnu/13/include;/usr/aarch64-linux-gnu/include;/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(aarch64-linux-gnu-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-wyV48S']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c165d/fast]
+        ignore line: [gmake: Warning: File 'Makefile' has modification time 0.095 s in the future]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_c165d.dir/build.make CMakeFiles/cmTC_c165d.dir/build]
+        ignore line: [gmake[1]: Entering directory '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-wyV48S']
+        ignore line: [gmake[1]: Warning: File 'CMakeFiles/cmTC_c165d.dir/flags.make' has modification time 0.078 s in the future]
+        ignore line: [Building CXX object CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/aarch64-linux-gnu-g++ --sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot   -isystem "/usr/aarch64-linux-gnu/include/c++" -isystem "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu" -B"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu" -B"/usr/bin" -fuse-ld=lld -U__GTHREAD_COND_INIT -D__GTHREAD_COND_INIT=0 -isystem "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include"    -v -o CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/aarch64-linux-gnu-g++]
+        ignore line: [Target: aarch64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04.1' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --with-sysroot=/ --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-libquadmath --disable-libquadmath-support --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --without-target-system-zlib --enable-multiarch --enable-fix-cortex-a53-843419 --disable-werror --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=aarch64-linux-gnu --program-prefix=aarch64-linux-gnu- --includedir=/usr/aarch64-linux-gnu/include --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) ]
+        ignore line: [COLLECT_GCC_OPTIONS='--sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot' '-isystem' '/usr/aarch64-linux-gnu/include/c++' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu' '-B' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu' '-B' '/usr/bin' '-fuse-ld=lld' '-U' '__GTHREAD_COND_INIT' '-D' '__GTHREAD_COND_INIT=0' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include' '-v' '-o' 'CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_c165d.dir/']
+        ignore line: [ /usr/libexec/gcc-cross/aarch64-linux-gnu/13/cc1plus -quiet -v -imultiarch aarch64-linux-gnu -isysroot /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot -D_GNU_SOURCE -U __GTHREAD_COND_INIT -D __GTHREAD_COND_INIT=0 -isystem /usr/aarch64-linux-gnu/include/c++ -isystem /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu -isystem /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c165d.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mlittle-endian -mabi=lp64 -version -fuse-ld=lld -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/ccOVOmmM.s]
+        ignore line: [GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04.1) version 13.3.0 (aarch64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include/aarch64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc-cross/aarch64-linux-gnu/13/include-fixed/aarch64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc-cross/aarch64-linux-gnu/13/include-fixed"]
+        ignore line: [ignoring duplicate directory "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/aarch64-linux-gnu/include/c++]
+        ignore line: [ /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu]
+        ignore line: [ /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include]
+        ignore line: [ /usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include/c++/13]
+        ignore line: [ /usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include/c++/13/aarch64-linux-gnu]
+        ignore line: [ /usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include/c++/13/backward]
+        ignore line: [ /usr/lib/gcc-cross/aarch64-linux-gnu/13/include]
+        ignore line: [ /usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/include]
+        ignore line: [ /mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 53fc328ada3169ba3a5eb8baba694987]
+        ignore line: [COLLECT_GCC_OPTIONS='--sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot' '-isystem' '/usr/aarch64-linux-gnu/include/c++' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu' '-B' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu' '-B' '/usr/bin' '-fuse-ld=lld' '-U' '__GTHREAD_COND_INIT' '-D' '__GTHREAD_COND_INIT=0' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include' '-v' '-o' 'CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_c165d.dir/']
+        ignore line: [ /usr/bin/aarch64-linux-gnu-as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccOVOmmM.s]
+        ignore line: [GNU assembler version 2.42 (aarch64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
+        ignore line: [COMPILER_PATH=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/:/usr/bin/:/usr/libexec/gcc-cross/aarch64-linux-gnu/13/:/usr/libexec/gcc-cross/aarch64-linux-gnu/13/:/usr/libexec/gcc-cross/aarch64-linux-gnu/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/:/usr/lib/gcc-cross/aarch64-linux-gnu/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/:/usr/bin/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/lib/../lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/lib/aarch64-linux-gnu/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/lib/../lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/../lib/:/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/lib/:/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='--sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot' '-isystem' '/usr/aarch64-linux-gnu/include/c++' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu' '-B' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu' '-B' '/usr/bin' '-fuse-ld=lld' '-U' '__GTHREAD_COND_INIT' '-D' '__GTHREAD_COND_INIT=0' '-isystem' '/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include' '-v' '-o' 'CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX static library libcmTC_c165d.a]
+        ignore line: [/usr/bin/cmake -P CMakeFiles/cmTC_c165d.dir/cmake_clean_target.cmake]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c165d.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/aarch64-linux-gnu-ar qc libcmTC_c165d.a CMakeFiles/cmTC_c165d.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/aarch64-linux-gnu-ranlib libcmTC_c165d.a]
+        ignore line: [gmake[1]: warning:  Clock skew detected.  Your build may be incomplete.]
+        ignore line: [gmake[1]: Leaving directory '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-wyV48S']
+        ignore line: [gmake: warning:  Clock skew detected.  Your build may be incomplete.]
+        ignore line: []
+        ignore line: []
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld/CMakeLists.txt:825 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-TvQOnJ"
+      binary: "/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-TvQOnJ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-isystem \"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu\" -B\"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu\" -B\"/usr/bin\" -fuse-ld=lld -isystem \"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include\""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,--sysroot=\"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot\" -L\"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu\" -static-libgcc -static-libstdc++ -L\"/usr/lib/gcc-cross/aarch64-linux-gnu/13\""
+      CMAKE_SYSROOT: "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-TvQOnJ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_805a4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_805a4.dir/build.make CMakeFiles/cmTC_805a4.dir/build
+        gmake[1]: Entering directory '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-TvQOnJ'
+        Building C object CMakeFiles/cmTC_805a4.dir/src.c.o
+        /usr/bin/aarch64-linux-gnu-gcc --sysroot=/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot -DCMAKE_HAVE_LIBC_PTHREAD  -isystem "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/include/aarch64-linux-gnu" -B"/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/lib/aarch64-linux-gnu" -B"/usr/bin" -fuse-ld=lld -isystem "/mnt/c/users/malke/uni/umfeld-rpios-sdk/sysroot/usr/local/include"  -o CMakeFiles/cmTC_805a4.dir/src.c.o -c /mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-TvQOnJ/src.c
+        Linking C static library libcmTC_805a4.a
+        /usr/bin/cmake -P CMakeFiles/cmTC_805a4.dir/cmake_clean_target.cmake
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_805a4.dir/link.txt --verbose=1
+        /usr/bin/aarch64-linux-gnu-ar qc libcmTC_805a4.a CMakeFiles/cmTC_805a4.dir/src.c.o
+        /usr/bin/aarch64-linux-gnu-ranlib libcmTC_805a4.a
+        gmake[1]: Leaving directory '/mnt/c/users/malke/uni/TSCGPFDAA2/umfeld-examples/Basics/load-image/build/CMakeFiles/CMakeScratch/TryCompile-TvQOnJ'
+        
+      exitCode: 0
+...

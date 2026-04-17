@@ -1,0 +1,14 @@
+prefix=/usr/local
+exec_prefix=${prefix}
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+Name: Umfeld
+Description: C++ environment for audio- and graphics-based applications
+URL: https://codeberg.org/Umfeld/umfeld
+Version: 2.7.0
+Requires: sdl3 freetype2 harfbuzz cairo libcurl
+Requires.private: libavcodec libavformat libavutil libswresample libswscale libavdevice portaudio-2.0
+Libs: -L${libdir} -lumfeld-lib -lglad
+Libs.private: -lumfeld-lib -lglad -lGL
+Cflags: -I${includedir} -I${includedir}/libraries -I${includedir}/shaders -I${includedir}/libraries/dr_libs -I${includedir}/libraries/ip -I${includedir}/libraries/libtess2 -I${includedir}/libraries/osc -I${includedir}/libraries/pffft -DGLM_ENABLE_EXPERIMENTAL

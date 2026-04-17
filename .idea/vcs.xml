@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/../../../umfeld" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../.." vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/emsdk" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../umfeld-libraries" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../umfeld-libraries/ableton-link/libraries/ableton-link" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../umfeld-libraries/ableton-link/libraries/ableton-link/modules/asio-standalone" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../umfeld-libraries/daisysp/libraries/daisysp" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../umfeld-libraries/daisysp/libraries/daisysp/DaisySP-LGPL" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../../umfeld-libraries/imgui/libraries/imgui" vcs="Git" />
+  </component>
+</project>
